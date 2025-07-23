@@ -5,8 +5,8 @@ import { createProxyMiddleware } from 'http-proxy-middleware';
 // Vytvoření Express aplikace
 const app = express();
 
-// Nastavení portu, na kterém bude proxy server běžet
-const PORT = 5000;
+// Nastavení portu, na kterém bude proxy server běžet (note: 5000 jiz byl na macos obsazen sluzbou Airplay)
+const PORT = 5100;
 
 // Povolení CORS pro všechny požadavky
 app.use(cors());

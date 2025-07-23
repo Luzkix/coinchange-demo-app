@@ -4,11 +4,9 @@ import CssBaseline from '@mui/material/CssBaseline';
 import { Navigate, Route, Routes } from 'react-router-dom';
 import theme from './styles/theme';
 import ROUTES from './constants/routes';
-import PublicLayout from './layouts/skeleton/PublicLayout/PublicLayout.tsx';
 import HomePage from './pages/HomePage';
 import CryptocurrenciesPage from './pages/CryptocurrenciesPage.tsx';
 import PortfolioPage from './pages/PortfolioPage.tsx';
-import PrivateLayout from './layouts/skeleton/PrivateLayout/PrivateLayout.tsx';
 import SignInPage from './pages/SignInPage.tsx';
 import SignUpPage from './pages/SignUpPage.tsx';
 import PublicRoute from './layouts/skeleton/PublicRoute/PublicRoute.tsx';
@@ -16,6 +14,8 @@ import PrivateRoute from './layouts/skeleton/PrivateRoute/PrivateRoute.tsx';
 import ProfilePage from './pages/ProfilePage.tsx';
 import TradePage from './pages/TradePage.tsx';
 import HomePagePrivate from './pages/HomePagePrivate.tsx';
+import PublicLayout from './layouts/skeleton/publicLayout/PublicLayout.tsx';
+import PrivateLayout from './layouts/skeleton/privateLayout/PrivateLayout.tsx';
 
 const App: FC = () => {
   return (

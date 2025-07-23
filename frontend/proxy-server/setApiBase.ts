@@ -10,7 +10,7 @@ import { OpenAPI as BackendOpenAPI } from '../src/api-generated/backend/core/Ope
 export function setApiBaseToProxyUrl(useProxy: boolean = true): void {
   if (useProxy) {
     // Using proxy server which runs on port 5000. Used automatically by vite for "dev" script
-    BackendOpenAPI.BASE = 'http://localhost:5000';
+    BackendOpenAPI.BASE = 'http://localhost:5100';
   } else {
     // Direct calls without proxy to be used for building docker image. Used automatically by vite for "build" script
     BackendOpenAPI.BASE = '';
