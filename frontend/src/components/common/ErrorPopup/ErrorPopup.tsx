@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Box, Fade, Typography } from '@mui/material';
-import ErrorOutlineIcon from '@mui/icons-material/ErrorOutline';
+import ErrorOutlinedIcon from '@mui/icons-material/ErrorOutlined';
 import { errorPopupStyles } from './styles';
 import {
   DEFAULT_ERROR_POPUP_AUTOHIDE_TIME,
@@ -58,7 +58,7 @@ export const ErrorPopup: React.FC<ErrorPopupProps> = ({
         <Fade in={true} key={message.id}>
           <Box sx={errorPopupStyles.popup}>
             <Box sx={errorPopupStyles.header}>
-              <ErrorOutlineIcon sx={errorPopupStyles.icon} />
+              <ErrorOutlinedIcon sx={errorPopupStyles.icon} />
               <Typography variant="body1" sx={errorPopupStyles.title}>
                 {message.text}
               </Typography>

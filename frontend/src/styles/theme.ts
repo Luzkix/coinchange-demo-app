@@ -59,8 +59,8 @@ const theme = createTheme({
           padding: '10px 24px',
           fontSize: '1rem',
         },
-        containedPrimary: {
-          '&:hover': {
+        contained: {
+          '&.MuiButton-colorPrimary:hover': {
             backgroundColor: signatureBlue,
           },
         },

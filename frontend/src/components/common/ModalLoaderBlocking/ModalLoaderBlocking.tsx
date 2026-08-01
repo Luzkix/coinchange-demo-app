@@ -7,12 +7,7 @@ interface ModalLoaderBlockingProps {
 }
 
 const ModalLoaderBlocking: React.FC<ModalLoaderBlockingProps> = ({ isOpen }) => (
-  <Modal
-    open={isOpen}
-    aria-labelledby="blocking-loader-modal"
-    disableEscapeKeyDown
-    disableAutoFocus
-  >
+  <Modal open={isOpen} aria-labelledby="blocking-loader-modal" disableAutoFocus>
     <Box sx={modalBoxStyle}>
       <CircularProgress />
     </Box>
