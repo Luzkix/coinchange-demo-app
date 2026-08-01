@@ -15,6 +15,9 @@ export const coinsTableStyles: Record<string, SxProps<Theme>> = {
       backgroundColor: 'background.default',
       borderRadius: 1,
     },
+    '& .MuiDataGrid-columnHeader': {
+      backgroundColor: 'background.default',
+    },
     '& .MuiDataGrid-cell': {
       borderBottom: '1px solid',
       borderColor: 'divider',

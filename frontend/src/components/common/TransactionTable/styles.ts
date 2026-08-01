@@ -37,6 +37,7 @@ export const transactionTableStyles: Record<string, SxProps<Theme>> = {
       backgroundColor: 'action.hover',
     },
     '& .MuiDataGrid-columnHeader': {
+      backgroundColor: 'background.default',
       // zmenšení prostoru mezi nadpisem a řadící šipkou
       m: 0,
       pr: 0,
