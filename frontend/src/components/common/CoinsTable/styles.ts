@@ -10,6 +10,7 @@ export const coinsTableStyles: Record<string, SxProps<Theme>> = {
     border: 'none',
     width: '100%',
     height: '100%',
+    backgroundColor: 'background.default',
     '& .MuiDataGrid-columnHeaders': {
       backgroundColor: 'background.default',
       borderRadius: 1,
