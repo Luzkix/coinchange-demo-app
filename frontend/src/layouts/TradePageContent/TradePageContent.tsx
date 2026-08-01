@@ -5,7 +5,7 @@ import { tradePageContentStyles } from './styles';
 import TradingForm from './TradingForm/TradingForm.tsx';
 import { useTranslation } from 'react-i18next';
 import { SxProps } from '@mui/material/styles';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import {
   SEARCHPARAM_BOUGHT_CURRENCY,
   SEARCHPARAM_SOLD_CURRENCY,

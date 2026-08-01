@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Box, IconButton, Menu, MenuItem, Tooltip } from '@mui/material';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { useAuth } from '../../../../contexts/AuthContext.tsx';
 import { userMenuStyles } from './styles.ts';
 import { useTranslation } from 'react-i18next';

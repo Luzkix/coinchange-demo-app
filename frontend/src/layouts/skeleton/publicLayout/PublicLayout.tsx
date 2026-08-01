@@ -1,5 +1,5 @@
 import React from 'react';
-import { Outlet } from 'react-router-dom';
+import { Outlet } from 'react-router';
 import { Box } from '@mui/material';
 import { useGeneralContext } from '../../../contexts/GeneralContext';
 import HeaderPublic from '../../../components/common/navBar/HeaderPublic/HeaderPublic.tsx';

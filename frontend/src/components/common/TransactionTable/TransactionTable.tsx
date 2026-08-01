@@ -218,7 +218,7 @@ const TransactionTable: React.FC<TransactionTableGridProps> = ({
             filterable: true,
             sortComparator: (a, b) => a.localeCompare(b),
             valueFormatter: (value: string | undefined) => {
-              return !!value ? convertOffsetDateTimeToFormatedString(value) : '';
+              return value ? convertOffsetDateTimeToFormatedString(value) : '';
             },
           },
         ] as GridColDef[])
@@ -239,7 +239,7 @@ const TransactionTable: React.FC<TransactionTableGridProps> = ({
             filterable: true,
             sortComparator: (a, b) => a.localeCompare(b),
             valueFormatter: (value: string | undefined) => {
-              return !!value ? convertOffsetDateTimeToFormatedString(value) : '';
+              return value ? convertOffsetDateTimeToFormatedString(value) : '';
             },
           },
         ] as GridColDef[])
@@ -259,7 +259,7 @@ const TransactionTable: React.FC<TransactionTableGridProps> = ({
             filterable: true,
             sortComparator: (a, b) => a.localeCompare(b),
             valueFormatter: (value: string | undefined) => {
-              return !!value ? value : '';
+              return value ? value : '';
             },
           },
         ] as GridColDef[])
@@ -270,7 +270,7 @@ const TransactionTable: React.FC<TransactionTableGridProps> = ({
       headerName: t('cryptocurrenciesPage:table.actions'),
       flex: 1,
       minWidth: 100,
-      renderCell: (params: GridRenderCellParams<any, TransactionResponseDto>) => (
+      renderCell: (params: GridRenderCellParams<TransactionResponseDto, TransactionResponseDto>) => (
         <Box sx={transactionTableStyles.actionsCell}>
           {params.row.processedAt == null && params.row.cancelledAt == null && (
             <Button

@@ -2,7 +2,7 @@ import React from 'react';
 import { AppBar, Box, Drawer, IconButton, Toolbar } from '@mui/material';
 import MenuIcon from '@mui/icons-material/Menu';
 import { useTranslation } from 'react-i18next';
-import { useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router';
 import { headerStyles } from './styles.ts';
 import ROUTES from '../../../../constants/routes.ts';
 import { changeAndSaveLanguage } from '../../../../locales/i18nConfig.ts';

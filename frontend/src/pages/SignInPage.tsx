@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router';
 import { UserLoginRequestDto } from '../api-generated/backend';
 import ROUTES from '../constants/routes.ts';
 import SignInForm from '../layouts/SignInForm/SignInForm.tsx';

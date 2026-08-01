@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Box, Button, List, ListItemButton, ListItemText, Paper } from '@mui/material';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router';
 import { profilePageStyles } from './styles';
 import { useUpdateUser } from '../../hooks/useUpdateUser.ts';
 import { UserUpdateRequestDto } from '../../api-generated/backend';

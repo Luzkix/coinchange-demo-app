@@ -108,7 +108,7 @@ export const getNewCoins = (fetchedCoinsData: CoinsMap, currency: string): CoinP
   if (!currencyData) return [];
 
   return Array.from(currencyData.entries())
-    .map(([_, { coinPair }]) => coinPair)
+    .map(([, { coinPair }]) => coinPair)
     .filter((coinPair) => coinPair.new)
     .sort((a, b) => {
       const volumeA = Number(a.approximate_quote_24h_volume || 0);
@@ -168,7 +168,7 @@ export const convertCoinsDataIntoCoinsTableRowData = (
   coinsData: CoinsMap,
   selectedCurrency: string,
 ): CoinsTableRowData[] => {
-  // @ts-ignore
+  // @ts-expect-error selectedCurrency key exists in CoinsMap
   return Array.from(coinsData.get(selectedCurrency).values()).map(({ coinPair, isTradeable }) => ({
     id: coinPair.product_id,
     coinSymbol: coinPair.base_currency_id,
@@ -220,8 +220,8 @@ export const convertCoinsDataAndUserBalanceDataIntoCoinsTableRowData = (
     };
   });
 
-  let fiatCurrenciesWithoutBalance: CurrencyResponseDto[] = [];
-  let fiatCurrenciesWithBalance: CurrencyBalanceResponseDto[] = [];
+  const fiatCurrenciesWithoutBalance: CurrencyResponseDto[] = [];
+  const fiatCurrenciesWithBalance: CurrencyBalanceResponseDto[] = [];
 
   // Adding FIAT currencies to the output
   // 3. split FIAT currencies based on whether they have or have not some balance

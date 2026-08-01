@@ -98,6 +98,7 @@ const CustomTextField: React.FC<CustomTextFieldProps> = ({
 
     // Keep existing error message intact if already set
     if (errorMessage && isError) {
+      // existing error message is kept
     }
     // Use default messages pro email/password types or validateErrorMessages for other types
     else if (type === 'email' && e.currentTarget.validity.typeMismatch) {
@@ -136,7 +137,7 @@ const CustomTextField: React.FC<CustomTextFieldProps> = ({
       name={name}
       value={value}
       onChange={(e) => {
-        onChange && onChange(e);
+        onChange?.(e);
         // When input changes and was error, then re-validate using handleInput function
         if (isError) {
           handleInput(e as React.FormEvent<HTMLInputElement>);

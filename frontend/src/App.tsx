@@ -1,7 +1,7 @@
 import { FC } from 'react';
 import { ThemeProvider } from '@mui/material/styles';
 import CssBaseline from '@mui/material/CssBaseline';
-import { Navigate, Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router';
 import theme from './styles/theme';
 import ROUTES from './constants/routes';
 import HomePage from './pages/HomePage';

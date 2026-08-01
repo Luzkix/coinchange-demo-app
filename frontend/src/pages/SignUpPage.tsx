@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router';
 import SignUpForm from '../layouts/SignUpForm/SignUpForm';
 import { useRegisterUser } from '../hooks/useRegisterUser';
 import ROUTES from '../constants/routes';

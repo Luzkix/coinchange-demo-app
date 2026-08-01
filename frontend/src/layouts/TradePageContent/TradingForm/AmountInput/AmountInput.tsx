@@ -45,14 +45,14 @@ const AmountInput: React.FC<AmountInputProps> = ({
             isSoldAmount
               ? value
               : Number(value) > 0 && Number.isFinite(Number(value))
-                ? `${value} ${!!currency ? currency.code : ''}`
-                : `0 ${!!currency ? currency.code : ''}`
+                ? `${value} ${currency ? currency.code : ''}`
+                : `0 ${currency ? currency.code : ''}`
           }
           onChange={onChange ? (e) => onChange(e.target.value) : undefined}
           placeholder={
             isSoldAmount
-              ? `max: ${balance} ${!!currency ? currency.code : ''}`
-              : `''  ${!!currency ? currency.code : ''}`
+              ? `max: ${balance} ${currency ? currency.code : ''}`
+              : `''  ${currency ? currency.code : ''}`
           }
           disabled={readOnly}
           inputProps={{ min: 0, step: 'any' }}
@@ -80,7 +80,7 @@ const AmountInput: React.FC<AmountInputProps> = ({
             );
             return listedCurrency ? listedCurrency.currency.code : selectedCode;
           }}
-          disabled={!!disabled ? disabled : false}
+          disabled={disabled ? disabled : false}
           displayEmpty
         >
           <MenuItem disabled dense sx={amountInputStyles.currencySelectFirstRowMenuItem}>

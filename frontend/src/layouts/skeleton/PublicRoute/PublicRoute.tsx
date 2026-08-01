@@ -1,7 +1,7 @@
 import { FC } from 'react';
 import { useAuth } from '../../../contexts/AuthContext.tsx';
 import { isTokenValid } from '../../../services/utils/jwtUtils.ts';
-import { Navigate, useLocation } from 'react-router-dom';
+import { Navigate, useLocation } from 'react-router';
 import ROUTES from '../../../constants/routes.ts';
 import ModalLoaderBlocking from '../../../components/common/ModalLoaderBlocking/ModalLoaderBlocking.tsx';
 

@@ -1,6 +1,6 @@
 import { FC, useEffect } from 'react';
 import { useAuth } from '../../../contexts/AuthContext.tsx';
-import { Navigate, useLocation } from 'react-router-dom';
+import { Navigate, useLocation } from 'react-router';
 import ROUTES from '../../../constants/routes.ts';
 import { isTokenValid } from '../../../services/utils/jwtUtils.ts';
 import ModalLoaderBlocking from '../../../components/common/ModalLoaderBlocking/ModalLoaderBlocking.tsx';

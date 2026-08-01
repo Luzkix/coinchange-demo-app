@@ -11,10 +11,11 @@ import {
   SEARCHPARAM_SOLD_CURRENCY,
 } from '../../../constants/customConstants';
 import { DefaultPageSizeOptionsEnum } from '../../../constants/configVariables.ts';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import CoinHeader from '../CoinHeader/CoinHeader.tsx';
 import cssStyles from './CoinsTable.module.css';
 import ROUTES from '../../../constants/routes.ts';
+import type { CoinPairDto } from '../../../api-generated/backend/models/CoinPairDto.ts';
 
 export interface CoinsTableRowData {
   id: string;
@@ -25,7 +26,7 @@ export interface CoinsTableRowData {
   volume24: number;
   isTradeable: boolean;
   isNew: boolean;
-  fullCoinPairData: any;
+  fullCoinPairData: CoinPairDto | null;
   userBalance?: number; //field to be conditionally displayed only in PortfolioPage table
 }
 
@@ -165,7 +166,7 @@ const CoinsTable: React.FC<CoinsDataGridProps> = ({ data, selectedCurrency, isPo
       field: 'actions',
       headerName: t('table.actions'),
       minWidth: 150,
-      renderCell: (params: GridRenderCellParams<any, CoinsTableRowData>) => {
+      renderCell: (params: GridRenderCellParams<CoinsTableRowData, CoinsTableRowData>) => {
         // POUZE PRO PORTFOLIOPAGE
         // najdi řádek s měnou která je rovna 'selectedCurrency' a jehož userBalance > 0.
         // action button na nákup chceme zobrazit pouze pokud má uživatel u vybrané selected currency (což bude soldCurrency) zůstatek > 0
@@ -179,7 +180,6 @@ const CoinsTable: React.FC<CoinsDataGridProps> = ({ data, selectedCurrency, isPo
               (row.userBalance ?? 0) > 0, // 4. Ujisti se, že userBalance > 0
           );
 
-        debugger;
         const canTrade = isPortfolioPage
           ? params.row.isTradeable && balanceRow != null
           : params.row.isTradeable;

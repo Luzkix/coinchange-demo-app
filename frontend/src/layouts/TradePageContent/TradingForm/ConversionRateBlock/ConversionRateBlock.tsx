@@ -48,7 +48,7 @@ const ConversionRateBlock: React.FC<ConversionRateBlockProps> = ({
     setUserRate(userRate);
 
     //always converting to standardRate before sending into onUserRateChange function
-    onUserRateChange && onUserRateChange(convertToOriginalRateFormat(userRate));
+    onUserRateChange?.(convertToOriginalRateFormat(userRate));
   };
 
   const convertToOriginalRateFormat = (userRate: string) => {

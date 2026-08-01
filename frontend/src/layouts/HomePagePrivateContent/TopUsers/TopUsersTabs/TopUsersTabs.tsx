@@ -120,7 +120,7 @@ export const TopUsersTabs: React.FC = () => {
         totalBalance:
           selectedCurrency == 'EUR'
             ? totalEurBalance
-            : totalEurBalance * (!!eurToUsdRate ? eurToUsdRate.marketConversionRate : 0),
+            : totalEurBalance * (eurToUsdRate ? eurToUsdRate.marketConversionRate : 0),
         profit: totalEurBalance == 0 ? 0 : (totalEurBalance / INITIAL_BONUS_AMOUNT - 1) * 100,
       });
     });

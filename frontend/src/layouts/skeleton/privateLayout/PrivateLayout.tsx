@@ -1,8 +1,8 @@
 import React from 'react';
-import { Outlet } from 'react-router-dom';
+import { Outlet } from 'react-router';
 import { Box } from '@mui/material';
 import Footer from '../../../components/common/Footer/Footer.tsx';
-import { publicLayoutStyles } from '../PublicLayout/styles.ts';
+import { publicLayoutStyles } from '../publicLayout/styles.ts';
 import HeaderPrivate from '../../../components/common/navBar/HeaderPrivate/HeaderPrivate.tsx';
 
 const PrivateLayout: React.FC = () => {
