@@ -42,7 +42,7 @@ COPY --from=backend-build /app/target/coinchange-backend-*.jar app.jar
 # Defaultní environment proměnné (lze přepsat při docker run)
 ENV SPRING_PROFILES_ACTIVE=devel \
     SERVER_PORT=2000 \
-    JWT_SECRET=changeME \
+    JWT_SECRET=bXktdmVyeS1zZWN1cmUtc2VjcmV0LWtleTEyMzQ1WEcqecqwecWQEc \
     JWT_EXPIRATION=3600000 \
     CONVERSION_VALIDITY=10 \
     DEFAULT_CURRENCY=EUR \
